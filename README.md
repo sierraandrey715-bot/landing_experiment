@@ -1,3 +1,4 @@
+![Tasa conversión a-b](Conversión-ab.png)
 # landing_experiment
 # 🧪 Experimento A/B en Página de Inicio (Landing Page)
 
