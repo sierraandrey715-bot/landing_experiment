@@ -52,3 +52,64 @@ El *notebook* sigue una estructura progresiva en 6 pasos:
 
 ## 🛠️ Herramientas y Librerías
 * **Python** (`pandas`, `numpy`, `scipy`, `statsmodels`, `matplotlib`, `seaborn`)
+
+## ⚙️ Cómo ejecutar este proyecto y acceder a los datos
+
+### 1. Acceso a los datasets
+Los conjuntos de datos utilizados en este análisis provienen de un entorno educativo controlado y combinan archivos planos (`.csv`) con consultas extraídas desde una base de datos relacional (**PostgreSQL**).
+
+* **Si el repositorio incluye la carpeta o archivos de datos:** Los archivos `.csv` ya están listos para cargarse de forma local mediante rutas relativas.
+* **Si los datos se consultan desde servidor o enlaces externos:** Por políticas de privacidad y peso de archivos, las credenciales de conexión a PostgreSQL no se incluyen en el código público. Para replicar la carga, crea un archivo `.env` en la raíz del proyecto o reemplaza las variables de conexión con tus propias credenciales o archivos locales en la primera celda de configuración del notebook.
+
+### 2. Requisitos previos
+Asegúrate de tener instalado **Python 3.9+** y las siguientes librerías principales:
+* `pandas` y `numpy` (manipulación y limpieza de datos)
+* `scipy` y `statsmodels` (pruebas estadísticas e intervalos de confianza)
+* `matplotlib` y `seaborn` (visualización de datos)
+* `sqlalchemy` y `psycopg2` *(solo si te conectas directamente a PostgreSQL)*
+
+### 3. Pasos para ejecutar el notebook
+
+#### Opción A: Ejecución local (Jupyter Notebook o VS Code)
+1. **Clona este repositorio:**
+   ```bash
+   git clone [## ⚙️ Cómo ejecutar este proyecto y acceder a los datos
+
+### 1. Acceso a los datasets
+Los conjuntos de datos utilizados en este análisis provienen de un entorno educativo controlado y combinan archivos planos (`.csv`) con consultas extraídas desde una base de datos relacional (**PostgreSQL**).
+
+* **Si el repositorio incluye la carpeta o archivos de datos:** Los archivos `.csv` ya están listos para cargarse de forma local mediante rutas relativas.
+* **Si los datos se consultan desde servidor o enlaces externos:** Por políticas de privacidad y peso de archivos, las credenciales de conexión a PostgreSQL no se incluyen en el código público. Para replicar la carga, crea un archivo `.env` en la raíz del proyecto o reemplaza las variables de conexión con tus propias credenciales o archivos locales en la primera celda de configuración del notebook.
+
+### 2. Requisitos previos
+Asegúrate de tener instalado **Python 3.9+** y las siguientes librerías principales:
+* `pandas` y `numpy` (manipulación y limpieza de datos)
+* `scipy` y `statsmodels` (pruebas estadísticas e intervalos de confianza)
+* `matplotlib` y `seaborn` (visualización de datos)
+* `sqlalchemy` y `psycopg2` *(solo si te conectas directamente a PostgreSQL)*
+
+### 3. Pasos para ejecutar el notebook
+
+#### Opción A: Ejecución local (Jupyter Notebook o VS Code)
+1. **Clona este repositorio:**
+   ```bash
+   git clone [https://github.com/sierraandrey715-bot/landing_experiment.git](https://github.com/sierraandrey715-bot/landing_experiment)
+      cd landing_experiment
+
+Instala las dependencias necesarias:
+
+```Bash
+pip install pandas numpy scipy matplotlib seaborn jupyter```
+
+Abre y ejecuta el análisis:
+Inicia Jupyter (jupyter notebook) o abre el archivo .ipynb directamente en Visual Studio Code, selecciona tu kernel de Python y ejecuta las celdas de arriba hacia abajo (Run All).
+
+Opción B: Ejecución en la nube (Google Colab — sin instalación local)
+Descarga el archivo .ipynb de este repositorio (o ábrelo directamente desde GitHub en Google Colab).
+
+Sube los archivos .csv correspondientes al panel lateral de archivos de la sesión de Colab y actualiza la ruta de lectura si es necesario.
+
+Ejecuta todas las celdas desde el menú Entorno de ejecución > Ejecutar todas.
+
+
+
