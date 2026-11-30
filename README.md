@@ -92,7 +92,6 @@ Asegúrate de tener instalado **Python 3.9+** y las siguientes librerías princi
 
 #### Opción A: Ejecución local (Jupyter Notebook o VS Code)
 1. **Clona este repositorio:**
-   ```bash
    git clone [https://github.com/sierraandrey715-bot/landing_experiment.git](https://github.com/sierraandrey715-bot/landing_experiment)
       cd landing_experiment
 
